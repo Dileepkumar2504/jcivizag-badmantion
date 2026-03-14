@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JCI Vizag Badminton Tournament</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:#0a0a23;
+}
+
+/* MAIN CONTAINER */
+
+.container{
+display:flex;
+min-height:100vh;
+}
+
+/* LEFT SIDE */
+
+.left{
+flex:1;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#04003f,#000000);
+padding:20px;
+}
+
+.left img{
+width:320px;
+max-width:90%;
+filter:drop-shadow(0 10px 20px rgba(0,0,0,0.5));
+}
+
+/* RIGHT SIDE */
+
+.right{
+flex:1;
+background:url("badminton.jpg") center/cover no-repeat;
+position:relative;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+/* DARK OVERLAY */
+
+.right::before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:linear-gradient(to bottom,rgba(0,0,0,0.5),rgba(0,0,0,0.8));
+}
+
+.right-content{
+position:relative;
+color:white;
+max-width:500px;
+}
+
+/* TITLE */
+
+.title{
+font-size:45px;
+font-weight:bold;
+margin-bottom:15px;
+letter-spacing:1px;
+}
+
+/* DETAILS */
+
+.details{
+font-size:18px;
+line-height:28px;
+margin-bottom:30px;
+opacity:0.9;
+}
+
+/* BUTTON */
+
+.btn{
+display:inline-block;
+padding:16px 45px;
+background:linear-gradient(45deg,#ff7a00,#ff2e00);
+color:white;
+text-decoration:none;
+font-size:20px;
+border-radius:50px;
+box-shadow:0 10px 25px rgba(0,0,0,0.5);
+transition:all 0.3s ease;
+}
+
+.btn:hover{
+transform:scale(1.08);
+box-shadow:0 15px 35px rgba(0,0,0,0.7);
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+.container{
+flex-direction:column;
+}
+
+.left{
+height:35vh;
+}
+
+.right{
+height:65vh;
+}
+
+.title{
+font-size:32px;
+}
+
+.details{
+font-size:16px;
+}
+
+.btn{
+font-size:18px;
+padding:14px 35px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- LEFT LOGO -->
+
+<div class="left">
+<img src="jci.jfif" alt="JCI Vizag Logo">
+</div>
+
+<!-- RIGHT SECTION -->
+
+<div class="right">
+
+<div class="right-content">
+
+<div class="title">
+🏸 Badminton Tournament
+</div>
+
+<div class="details">
+Organized by <b>JCI Vizag</b><br>
+Date: 29-MARCH-2026<br>
+Project Chairperson: <br>
+</div>
+
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSd091-KmcNnN6SAqh50daXaSycdIedmhGy79cazoKGt19qViA/viewform?usp=header"
+class="btn" target="_blank">
+
+Register Now
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
